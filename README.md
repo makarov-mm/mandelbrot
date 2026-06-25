@@ -1,2 +1,2 @@
-# mandelbrot
-Mandelbrot fractal
+## Screenshot
+![Screenshot](mandelbrot.jpg)
